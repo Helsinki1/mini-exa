@@ -2,6 +2,8 @@
 
 Group mirrors of the same work under one search result while keeping revisions with changed evidence independently retrievable.
 
+**Worker contract.** Use parsed versions and fingerprints to assign a work ID and record URL aliases. Retain stable [version and chunk IDs](../../infra/postgres/schemas/) for citations.
+
 ## Reproduce first
 
 Group identical text by content hash. Then run [DataTrove’s FineWeb MinHash pipeline](https://github.com/huggingface/datatrove/blob/441859a817523971db38ced2612b08f80b194d76/examples/fineweb.py) on a fixed snapshot of [parsed documents](../03-quality/). Preserve its normalization, five-word shingles, 14 buckets of eight hashes and 64-bit precision. Check that Mini-Exa produces the same candidate pairs and cluster membership before tuning.

@@ -2,6 +2,8 @@
 
 Return the exact figure, table or passage supporting a claim, with a link to its paper version and page.
 
+**Service contract.** Return [evidence](../) with a version ID, chunk ID, page and region. Keep the multi-vector reference experiment separate from the single-vector serving path. Compare both on the same evidence before adopting a new index format.
+
 ## Reproduce first
 
 Evaluate [ColPali v1.3](https://huggingface.co/vidore/colpali-v1.3/tree/1b5c8929330df1a66de441a9b5409a878f0de5b0) using [MTEB 1.38.34](https://pypi.org/project/mteb/1.38.34/). Use the test splits and dataset revisions in the linked result files. Match the reference image processing and multi-vector scoring before changing either.

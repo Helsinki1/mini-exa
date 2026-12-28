@@ -8,6 +8,11 @@ Own datasets, [post-training](06-post-training/), evaluation and release decisio
 | `evaluate` | `candidate_id`, `suite_id` | `evaluation_id` with metrics against the incumbent on the same frozen snapshot |
 | `promote` | `evaluation_id` | Approved `release_id` and previous release for rollback |
 
+## Learning new capabilities without losing old ones
+
+- **Continual learning.** Compare training on new examples alone with mixing in earlier training examples (replay). Use the same starting checkpoint and training budget. Measure gains on the new skill and retention on each established skill using held-out examples.
+- **Behavioral regressions.** Compare each candidate with the current model on the same examples. Count previously correct predictions that become incorrect separately from fixes. Before training, set a maximum regression rate per skill and identify critical cases. Block promotion if a limit is exceeded or a critical case regresses.
+
 ## What can change independently?
 
 | Change | Before promotion |

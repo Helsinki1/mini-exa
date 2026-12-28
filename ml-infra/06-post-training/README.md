@@ -14,4 +14,6 @@ Collect separate training examples where a plausible paper satisfies every const
 
 Freeze document embeddings. Starting from the same query encoder, compare no update, new examples alone and a mix of new and previous examples. Match optimizer steps across training runs. Use [L²R](https://arxiv.org/abs/2308.11512) to study forgetting and index compatibility.
 
-Set a maximum acceptable recall loss per existing query group before training. Report Recall@10 changes for both multi-constraint and established queries, lost hits and paired confidence intervals. Keep the previous model and index together for rollback.
+Apply the [retention and regression checks](../#learning-new-capabilities-without-losing-old-ones) to each query group. Report Recall@10 changes with paired confidence intervals. For each query, list labeled papers that left the top ten separately from those that entered. A gain on one paper can hide a loss on another even when recall stays flat.
+
+Use recurring failures to select similar training examples for the next run. Keep evaluation cases held out and preserve the previous model and index together for rollback.

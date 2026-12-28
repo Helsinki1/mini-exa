@@ -1,0 +1,33 @@
+# Keep PostgreSQL storage and corpus exports outside the checkout.
+pgdata/
+pg_data/
+postgres-data/
+data/
+backups/
+dumps/
+exports/
+*.dump
+*.dump.*
+*.backup
+*.backup.*
+*.pgdump
+*.pgdata
+*.tar
+*.tar.*
+*.csv
+*.csv.*
+*.tsv
+*.tsv.*
+*.jsonl
+*.jsonl.*
+*.ndjson
+*.ndjson.*
+*.parquet
+documents.json
+documents.json.*
+
+# Treat SQL as a potential database dump unless it is project source.
+*.sql
+*.sql.*
+!infra/postgres/migrations/[0-9]*.sql
+!search-api/bm25.sql

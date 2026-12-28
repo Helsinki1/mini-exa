@@ -1,5 +1,7 @@
 # search-api
 
+**Implemented now** — [Single-table retrieval](RETRIEVAL.md) covers BM25, embedding search, hybrid search and current document lookup. The contracts below describe the longer-term design.
+
 The only public backend owns validation, authorization, [retrieval](01-retrieval/), [multimodal evidence](07-multimodal/), answer generation and durable application jobs.
 
 ## Public HTTP contract

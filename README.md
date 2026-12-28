@@ -1,5 +1,15 @@
 # Mini-Exa
 
+![Mini-Exa architecture showing the web client, search and corpus services, model serving, training and shared storage](mini-exa-web/public/images/01-system-overview.png)
+
+![Public search-api endpoints for Search and Contents, Answer and Agent, and Websets](mini-exa-web/public/images/02-search-api.png)
+
+![Scheduled corpus jobs for crawling, refreshing, deduplicating and publishing documents](mini-exa-web/public/images/03-corpus-workflows.png)
+
+![PostgreSQL and pgvector retrieval from metadata filters and keyword matching to IVF candidates, full-vector scoring and reranking](mini-exa-web/public/images/04-indexing-and-retrieval.png)
+
+![Private embedding and reranking endpoints and the workflow for releasing compatible models and indexes](mini-exa-web/public/images/05-model-releases.png)
+
 Build three research products behind one public API over a persistent index of papers, project pages and revisions. Start with **Search & Contents** so users can find a paper and inspect the exact evidence behind each result.
 
 ## Product workflows

@@ -5,7 +5,8 @@ Use durable PostgreSQL job records with separate claim permissions. Each submiss
 | Queue | Producer → worker | Contract |
 | --- | --- | --- |
 | Application | [search-api](../../search-api/) → application worker | Run an investigation or build a Webset on a pinned release. Save progress and cited results under the owner’s ID. |
-| Corpus | Scheduler → [corpus-api](../../corpus-api/) → corpus worker | Start a budgeted crawl, revisit due sources or build a private index from a snapshot and profile. |
+| Crawl | Scheduler → [crawler-api](../../crawler-api/) | Fetch approved URLs within a budget and queue results for review. The local worker runs synchronously. |
+| Corpus | Scheduler → [corpus-api](../../corpus-api/) → corpus worker | Review candidate links, revisit due sources or build a private index from a snapshot and profile. |
 | ML | Offline runner → [ml-infra](../../ml-infra/) | Train, request a candidate build through the scheduler when necessary, evaluate and promote the tested release. |
 
 ## Job lifecycle
